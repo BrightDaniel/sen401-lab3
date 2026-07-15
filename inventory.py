@@ -22,11 +22,25 @@ inventory: list[dict] = [
 
 
 def add_item(item_name: str, quantity: int, price: float) -> None:
-    # Adaptive maintenance: replaced manual validation with Pydantic
-    # model (InventoryItem), and updated type hints for Python 3.12.
     validated = InventoryItem(item_name=item_name, quantity=quantity, price=price)
     inventory.append({
         "item_name": validated.item_name,
         "quantity": validated.quantity,
         "price": validated.price,
     })
+
+
+def average_price(data: list[dict]) -> float:
+    # Perfective maintenance: added statistic beyond total stock value.
+    if not data:
+        return 0
+    total = sum(item["price"] for item in data)
+    return total / len(data)
+
+
+def print_summary(data: list[dict]) -> None:
+    # Perfective maintenance: clearer, aligned console output.
+    print("Inventory Summary:")
+    for item in data:
+        print(f"  {item['item_name']:<10} qty:{item['quantity']:>4}  price:${item['price']:>7.2f}")
+    print(f"\nAverage Price: ${average_price(data):.2f}")
