@@ -1,0 +1,29 @@
+commit e4b36085c94e4e6c9f6c59481f57ee685c4586cc
+Author: brightdaniel <oghorbright1@gmail.com>
+Date:   Wed Jul 15 05:48:35 2026 +0100
+
+    refactor: add docstrings and wrap demo execution in main guard
+
+commit 36fbef55cfe7a8de20a85217e951df5a706cc57f
+Author: brightdaniel <oghorbright1@gmail.com>
+Date:   Wed Jul 15 05:47:38 2026 +0100
+
+    feat: add average_price and print_summary formatting
+
+commit f12db212198e970896969dd02aedc55ff1998b25
+Author: brightdaniel <oghorbright1@gmail.com>
+Date:   Wed Jul 15 05:46:52 2026 +0100
+
+    feat: add Pydantic validation and Python 3.12 type hints
+
+commit e7aeb6c7b38e1513f5d798008cc150a07378ff2f
+Author: brightdaniel <oghorbright1@gmail.com>
+Date:   Wed Jul 15 05:45:42 2026 +0100
+
+    fix: validate item_name, quantity and price in add_item
+
+commit b881cdb5edf6461f7e15b0534869512f91274944
+Author: brightdaniel <oghorbright1@gmail.com>
+Date:   Tue Jul 14 23:48:18 2026 +0100
+
+    Initial commit: modular inventory management demo
